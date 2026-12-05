@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.neonvideosampler",
+  "appName": "Neon Sampler",
+  "webDir": "www",
+  "backgroundColor": "#050505",
+  "android": {
+    "allowMixedContent": false
+  }
+}
